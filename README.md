@@ -57,12 +57,6 @@ Enterprise RAG Knowledge Assistant
 
 ---
 
-### CareOps
-
-Healthcare Operations Platform
-
----
-
 # Our Mission
 
 > We believe technology should be simple, scalable and impactful.
